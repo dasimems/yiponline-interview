@@ -13,7 +13,8 @@ It demonstrates modern React Native practices such as:
 
 ## Project Structure
 
-.
+```bash
+
 ├── App.tsx                # Entry point
 ├── app.json               # Expo config
 ├── package.json           # Dependencies
@@ -30,6 +31,8 @@ It demonstrates modern React Native practices such as:
 │   ├── stores/            # Zustand state management
 │   ├── styles/            # Global styles
 │   └── utils/             # Helper functions & constants
+
+```
 
 ## 🛠 Features
 
