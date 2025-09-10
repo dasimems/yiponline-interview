@@ -1,0 +1,54 @@
+{
+  "expo": {
+    "name": "Yip online",
+    "slug": "yip-online",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./src/assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./src/assets/splash-icon-light.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.dasimems2.yiponline",
+      "appleTeamId": "6T473M8YFJ"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./src/assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.dasimems2.yiponlineinterviev"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    }
+  },
+  "plugin": [
+    [
+      "expo-splash-screen",
+      {
+        "backgroundColor": "#ffffff",
+        "image": "./src/assets/splash-icon-light.png",
+        "dark": {
+          "image": "./src/assets/splash-icon-dark.png",
+          "backgroundColor": "#0F0C15"
+        },
+        "imageWidth": 200
+      }
+    ],
+    [
+      "expo-image-picker",
+      {
+        "photosPermission": "The app accesses your photos to let you add image for your profile.",
+        "cameraPermission": "The app accesses your camera to let you take images for your profile."
+      }
+    ]
+  ]
+}

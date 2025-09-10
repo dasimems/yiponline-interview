@@ -1,0 +1,16 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "baseUrl": ".", // Base URL for resolving non-relative module names
+    "paths": {
+      "@assets/*": ["src/assets/*"],
+      "@navigation/*": ["src/navigation/*"],
+      "@screens/*": ["src/screens/*"],
+      "@component/*": ["src/component/*"],
+      "@utils/*": ["src/utils/*"],
+      "@hook/*": ["src/hooks/*"],
+      "@store/*": ["src/stores/*"]
+    }
+  }
+}
